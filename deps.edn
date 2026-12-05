@@ -7,7 +7,7 @@
  {;; the JSON lines
   metosin/jsonista {:mvn/version "1.0.2"}
   ;; the settings, checked before anything is written
-  metosin/malli    {:mvn/version "0.20.3"}}
+  metosin/malli    {:mvn/version "0.20.4"}}
 
  :aliases
  {;; the tests:  clojure -X:test
